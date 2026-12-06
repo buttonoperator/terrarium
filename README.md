@@ -22,17 +22,17 @@ python -m http.server -d docs 8000
 <!-- STATUS:start -->
 | | |
 |---|---|
-| **Tick** | 8178 (day 340, hour 18 of year 6, deep winter) |
-| **Temperature** | 5.5 C |
-| **Flora** | 447 (4156 C units, tallest 7.8 tiles) |
+| **Tick** | 8187 (day 341, hour 03 of year 6, deep winter) |
+| **Temperature** | 6.0 C |
+| **Flora** | 447 (3918 C units, tallest 7.8 tiles) |
 | **Grazers** | 0 (0 C units) |
-| **Predators** | 13 (61 C units) |
-| **Decomposers** | 343 (400 C units) |
-| **Atmosphere** | CO2 11700, vapour 5329, cloud 8009 |
-| **Soil** | 56% saturated, mineral N 1776, litter C 9265 |
+| **Predators** | 13 (59 C units) |
+| **Decomposers** | 340 (403 C units) |
+| **Atmosphere** | CO2 11916, vapour 4888, cloud 7810 |
+| **Soil** | 58% saturated, mineral N 1781, litter C 9258 |
 | **Lineages** | 4 living of 18 ever, 12 recolonisations |
-| **Mass ledger** | C -7.85e-09, N -1.36e-12, H2O +2.11e-09 drift |
-| **Updated** | 2026-12-06 02:21 UTC |
+| **Mass ledger** | C -7.71e-09, N +3.18e-12, H2O +2.07e-09 drift |
+| **Updated** | 2026-12-06 11:55 UTC |
 <!-- STATUS:end -->
 
 ## What is actually simulated
@@ -126,10 +126,10 @@ goes thousands of ticks at a stretch with all four guilds coexisting unaided.
 <!-- LINEAGES:start -->
 | Lineage | Guild | Count | Biomass | Founded (tick) |
 |---|---|---|---|---|
-| Nimune | decomposer | 343 | 399.6 | 2591 |
-| Luniss | flora | 254 | 2002.3 | 0 |
-| Nimarn | flora | 193 | 2153.6 | 0 |
-| Selium | predator | 13 | 60.9 | 6889 |
+| Nimune | decomposer | 340 | 402.6 | 2591 |
+| Luniss | flora | 255 | 1926.7 | 0 |
+| Nimarn | flora | 192 | 1991.6 | 0 |
+| Selium | predator | 13 | 59.2 | 6889 |
 <!-- LINEAGES:end -->
 
 ## Graphics
