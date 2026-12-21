@@ -1,6 +1,6 @@
 # Chronicle
 
-Notable events, newest first. Tick 8493, year 6.
+Notable events, newest first. Tick 8502, year 6.
 
 - **t8330** (recolonisation) Grazer guild had died out; Corara arrives from outside with 14 propagules.
 - **t7970** (recolonisation) Grazer guild had died out; Vesiva arrives from outside with 14 propagules.
