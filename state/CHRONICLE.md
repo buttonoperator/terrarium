@@ -1,6 +1,6 @@
 # Chronicle
 
-Notable events, newest first. Tick 8799, year 7.
+Notable events, newest first. Tick 8808, year 7.
 
 - **t8690** (recolonisation) Grazer guild had died out; Voedra arrives from outside with 14 propagules.
 - **t8640** (year) Year 7 begins; high summer, 21.3 C.
